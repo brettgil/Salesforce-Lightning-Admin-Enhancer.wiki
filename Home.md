@@ -8,6 +8,8 @@ Current functionality includes:
  - Process Builder properties pane resizing and copy input values functionality.
  - Add custom Favorite Quick Links to the Home Nav Rail.
 
+All options can be turned on or off from the extension's options page. (Right click > Options)
+
 All enhancements are based on the post rendering of the lightning page. This means, if / when Salesforce changes the layout, features may break. 
 
 Please let suggestions and comments.
